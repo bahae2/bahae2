@@ -18,7 +18,7 @@
 
 ###
 
-<p align="left">I'm Bahae from Algeria<br><br>- 🔭 I’m working as casheer temporarly<br>- 📚 I'm currently learning quantum computing<br>- ⚡ In my free time I do some gaming</p>
+<p align="left">I'm Bahae from Algeria<br><br>- 📚 I'm currently learning quantum computing<br>- ⚡ In my free time I do some gaming</p>
 
 ###
 
